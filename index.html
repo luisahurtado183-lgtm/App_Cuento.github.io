@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Luz entre las Estrellas — Libro</title>
+  <link rel="stylesheet" href="proyectolibro.css">
+</head>
+<body>
+    <!-- Splash Screen -->
+<div id="splash-screen">
+  <div class="splash-bg"></div>
+  <div class="splash-content">
+    <h1 class="splash-title">Luz entre las Estrellas</h1>
+    <p class="splash-subtitle">Creado por la Fundación Colegio Madre Laura</p>
+    <div class="progress-bar">
+      <div class="progress-fill"></div>
+    </div>
+  </div>
+</div>
+
+  <img src="https://www.mochilerosviajeros.com/wp-content/uploads/2021/02/AURORA-BOREAL-scaled.jpg" alt="">
+
+  <!-- Barra superior (20%) -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo" aria-hidden="true"></div>
+      <div class="title">Luz entre las Estrellas</div>
+    </div>
+
+    <div class="lang-buttons" role="toolbar" aria-label="Idiomas">
+      <button class="lang active" data-lang="es">🇪🇸 Español</button>
+      <button class="lang" data-lang="en">🇬🇧 English</button>
+      <button class="lang" data-lang="fr">🇫🇷 Français</button>
+      <button class="lang" data-lang="it">🇮🇹 Italiano</button>
+      <button class="lang" data-lang="de">🇩🇪 Deutsch</button>
+      <button id="openBook" class="open-btn">Abrir libro</button>
+    </div>
+  </header>
+
+  <!-- Área del libro (80%) -->
+  <main class="stage" role="main">
+    <div class="book-wrap" aria-hidden="false">
+      <div class="book closed" id="book">
+        <!-- Portada (front) -->
+        <div class="cover front" id="frontCover" aria-hidden="false">
+          <div class="cover-inner">
+            <div class="cover-title">Luz entre las Estrellas</div>
+            <div class="cover-sub">Un cuento de Valentina Torres</div>
+            <div class="open-hint">Pulsa "Abrir libro"</div>
+          </div>
+        </div>
+
+        <!-- Contenedor de páginas (se rellenará con JS) -->
+        <div class="pages" id="pages" aria-hidden="true">
+          <!-- shell creado por JS -->
+        </div>
+
+        <!-- Contraportada (back) -->
+        <div class="cover back" id="backCover" aria-hidden="true">
+          <div class="cover-inner">
+            <div class="cover-title">Fin</div>
+            <div class="cover-sub">Gracias por leer</div>
+          </div>
+        </div>
+
+        <div class="gutter" aria-hidden="true"></div>
+      </div>
+
+      <!-- Controles -->
+      <div class="controls" aria-hidden="false">
+        <button id="prevBtn" class="nav-btn">◀ Anterior</button>
+        <button id="nextBtn" class="nav-btn">Siguiente ▶</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="proyectojavascriv.js"></script>
+</body>
+</html>
